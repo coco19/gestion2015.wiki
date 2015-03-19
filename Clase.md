@@ -1,0 +1,1 @@
+Lectura, corrección y mejora de los apuntes tomados en clase
